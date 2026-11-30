@@ -1,0 +1,37 @@
+# nightly_scan log — scam_hunter 夜間実行ログ (編集済み)
+#
+# 本ファイルは uBlacklist.txt の更新履歴である。生ログ (logs/*.raw.log) と DB (db/*.db) は
+# .gitignore で除外し、リポジトリには本ファイルのみを含める。
+# 記載しないもの: トークン・認証情報・ローカル絶対パス・生 HTML・Cookie。
+
+## 2026-11 (uBlacklist.txt 更新履歴)
+[2026-11-01T04:30+09:00] night=2026-11-01 mode=publish
+[2026-11-02T04:30+09:00] night=2026-11-02 mode=publish
+[2026-11-03T04:30+09:00] night=2026-11-03 mode=publish
+[2026-11-04T04:30+09:00] night=2026-11-04 mode=publish
+[2026-11-05T04:30+09:00] night=2026-11-05 mode=publish
+[2026-11-06T04:30+09:00] night=2026-11-06 mode=publish
+[2026-11-07T04:30+09:00] night=2026-11-07 mode=publish
+[2026-11-08T04:30+09:00] night=2026-11-08 mode=publish
+[2026-11-09T04:30+09:00] night=2026-11-09 mode=publish
+[2026-11-10T04:30+09:00] night=2026-11-10 mode=publish
+[2026-11-11T04:30+09:00] night=2026-11-11 mode=publish
+[2026-11-12T04:30+09:00] night=2026-11-12 mode=publish
+[2026-11-13T04:30+09:00] night=2026-11-13 mode=publish
+[2026-11-14T04:30+09:00] night=2026-11-14 mode=publish
+[2026-11-15T04:30+09:00] night=2026-11-15 mode=publish
+[2026-11-16T04:30+09:00] night=2026-11-16 mode=publish
+[2026-11-17T04:30+09:00] night=2026-11-17 mode=publish
+[2026-11-18T04:30+09:00] night=2026-11-18 mode=publish
+[2026-11-19T04:30+09:00] night=2026-11-19 mode=publish
+[2026-11-20T04:30+09:00] night=2026-11-20 mode=publish
+[2026-11-21T04:30+09:00] night=2026-11-21 mode=publish
+[2026-11-22T04:30+09:00] night=2026-11-22 mode=publish
+[2026-11-23T04:30+09:00] night=2026-11-23 mode=publish
+[2026-11-24T04:30+09:00] night=2026-11-24 mode=publish
+[2026-11-25T04:30+09:00] night=2026-11-25 mode=publish
+[2026-11-26T04:30+09:00] night=2026-11-26 mode=publish
+[2026-11-27T04:30+09:00] night=2026-11-27 mode=publish
+[2026-11-28T04:30+09:00] night=2026-11-28 mode=publish
+[2026-11-29T04:30+09:00] night=2026-11-29 mode=publish
+[2026-11-30T04:30+09:00] night=2026-11-30 mode=publish

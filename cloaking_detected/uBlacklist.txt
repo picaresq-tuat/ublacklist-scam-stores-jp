@@ -22,6 +22,7 @@
 *://*.amwajalmasharia.sa/*
 *://*.anict-mali.com/*
 *://*.apply.ua/*
+*://*.assets-name-innovation.co.jp/*
 *://*.av01.media/*
 *://*.baltimorepositive.com/*
 *://*.betterhomesal.com/*
@@ -36,6 +37,7 @@
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
 *://*.chempion-bel.ru/*
+*://*.clickoala.com/*
 *://*.cloud.microsoft/*
 *://*.creditfoncier.cm/*
 *://*.cryptonaat.com/*
@@ -101,6 +103,7 @@
 *://*.launchtech.in/*
 *://*.lechantdesamandes.fr/*
 *://*.ledia.se/*
+*://*.legacybatonsafaris.com/*
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
 *://*.logopedievooriedereen.nl/*
@@ -110,6 +113,7 @@
 *://*.mangadex.org/*
 *://*.mangaloasis.com/*
 *://*.manifestlao.com/*
+*://*.marae.de/*
 *://*.marangoniadvocaciainternacional.com/*
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
