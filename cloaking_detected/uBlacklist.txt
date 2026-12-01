@@ -19,6 +19,7 @@
 *://*.albsaer.com/*
 *://*.aldhiyainternational.com/*
 *://*.amnt5888.com/*
+*://*.ampcuscyber.com/*
 *://*.amwajalmasharia.sa/*
 *://*.anict-mali.com/*
 *://*.apply.ua/*
@@ -38,6 +39,7 @@
 *://*.cbfinestfood.com/*
 *://*.chempion-bel.ru/*
 *://*.clickoala.com/*
+*://*.cliquee.ir/*
 *://*.cloud.microsoft/*
 *://*.creditfoncier.cm/*
 *://*.cryptonaat.com/*
@@ -96,6 +98,7 @@
 *://*.kidstalentawards.ao/*
 *://*.kojorestaurant.com/*
 *://*.kortekbilisim.com/*
+*://*.kotobuki-genboku.com/*
 *://*.krishnagrafix.com/*
 *://*.kundalishastra.com/*
 *://*.lanamequipmentfinance.com/*
@@ -104,6 +107,7 @@
 *://*.lechantdesamandes.fr/*
 *://*.ledia.se/*
 *://*.legacybatonsafaris.com/*
+*://*.levende-skog.no/*
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
 *://*.logopedievooriedereen.nl/*
@@ -143,6 +147,7 @@
 *://*.optimizaralojamiento.com/*
 *://*.parade-teine.com/*
 *://*.parkandfieldchicago.com/*
+*://*.parsenursing.ir/*
 *://*.phoopwintsan.com/*
 *://*.pi.tn/*
 *://*.piwswidnik.pl/*
