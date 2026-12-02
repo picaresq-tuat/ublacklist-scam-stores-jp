@@ -12,6 +12,7 @@
 *://*.20bet.id/*
 *://*.360digiboost.com/*
 *://*.aardschok.net/*
+*://*.aboveandbeyond.group/*
 *://*.abubshait.family/*
 *://*.aca-etterbeek.be/*
 *://*.admin.ph/*
@@ -23,6 +24,7 @@
 *://*.amwajalmasharia.sa/*
 *://*.anict-mali.com/*
 *://*.apply.ua/*
+*://*.armedfizjo.pl/*
 *://*.assets-name-innovation.co.jp/*
 *://*.av01.media/*
 *://*.baltimorepositive.com/*
@@ -100,6 +102,7 @@
 *://*.kortekbilisim.com/*
 *://*.kotobuki-genboku.com/*
 *://*.krishnagrafix.com/*
+*://*.krs-recruitment.com/*
 *://*.kundalishastra.com/*
 *://*.lanamequipmentfinance.com/*
 *://*.laravellive.pk/*
@@ -132,6 +135,7 @@
 *://*.moomoo.com/*
 *://*.mtv-handball.com/*
 *://*.muke.ai/*
+*://*.mustuniversity.tn/*
 *://*.nailedbeautysherwood.com/*
 *://*.nas-oman.com/*
 *://*.nathanzola.com/*
