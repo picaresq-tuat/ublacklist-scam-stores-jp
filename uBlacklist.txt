@@ -49,7 +49,6 @@
 *://*.ghostintheshell-sac2045.jp/*
 *://*.gotojimuki.co.jp/*
 *://*.grabmale-langenbahn.de/*
-*://*.houseofperpetualevolution.com/*
 *://*.iicthk.org/*
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
@@ -63,6 +62,7 @@
 *://*.karnikdentalclinic.com/*
 *://*.kingram.jp/*
 *://*.kixi.jp/*
+*://*.knoxfiscalcourt.com/*
 *://*.kon-fishing.com/*
 *://*.lesclefsdor.org/*
 *://*.lets-play-2.com/*
@@ -72,6 +72,7 @@
 *://*.mavenbrain.com/*
 *://*.mingeikan-osaka.or.jp/*
 *://*.minto.tech/*
+*://*.mituyahome.co.jp/*
 *://*.monitor.kantar.com/*
 *://*.my-esthetic.com/*
 *://*.mygolfway.com/*
