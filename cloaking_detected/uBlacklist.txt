@@ -57,6 +57,8 @@
 *://*.ecpp.eu/*
 *://*.eden-europe.eu/*
 *://*.elcajonrvrentals.com/*
+*://*.elprotech.pl/*
+*://*.eltragaluz.com/*
 *://*.energokompressor.kz/*
 *://*.energowatch.hu/*
 *://*.eurasiantactical.de/*
