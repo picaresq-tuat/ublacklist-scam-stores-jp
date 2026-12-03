@@ -81,6 +81,7 @@
 *://*.nichinichi.com/*
 *://*.nicolenaworld.com/*
 *://*.niva.skin/*
+*://*.office-ichiba.com/*
 *://*.omocoro.jp/*
 *://*.orelcbt.com/*
 *://*.paolocodeluppi.com/*
@@ -101,7 +102,6 @@
 *://*.shikosakugo.net/*
 *://*.shinkenchiku.online/*
 *://*.shrigirajjipolymers.co.in/*
-*://*.softest.jp/*
 *://*.ssp2.pl/*
 *://*.stavebniny-elckner.cz/*
 *://*.stealthone.net/*
@@ -110,6 +110,7 @@
 *://*.szolyvaipark.org/*
 *://*.tecai.site/*
 *://*.tequilasunrisefest.com/*
+*://*.thewdstore.com/*
 *://*.tipstour.net/*
 *://*.tokashiki.info/*
 *://*.top-dienst.ch/*
