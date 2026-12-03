@@ -19,7 +19,6 @@
 *://*.auszeit-theresablank.de/*
 *://*.av01.tv/*
 *://*.beignet-tokyo.jp/*
-*://*.best-com.site/*
 *://*.best-style.co.jp/*
 *://*.bobbysfashions.com/*
 *://*.buurtpreventiewernhoutsburg.nl/*
@@ -61,6 +60,7 @@
 *://*.japanes-girl.jp/*
 *://*.kalamasz-ksiegowosc.pl/*
 *://*.karnikdentalclinic.com/*
+*://*.kingram.jp/*
 *://*.kixi.jp/*
 *://*.kon-fishing.com/*
 *://*.lesclefsdor.org/*
