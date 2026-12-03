@@ -35,6 +35,7 @@
 *://*.c-cesar.com/*
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
+*://*.chempion-bel.ru/*
 *://*.cloud.microsoft/*
 *://*.creditfoncier.cm/*
 *://*.cryptonaat.com/*
@@ -49,11 +50,13 @@
 *://*.donanimhaber.com/*
 *://*.doscrealty.com/*
 *://*.ds-cab-ivanoff.com/*
+*://*.e-a-tiles.co.uk/*
 *://*.eabs.ug/*
 *://*.ecofaune.org/*
 *://*.econnect.mv/*
 *://*.ecpp.eu/*
 *://*.eden-europe.eu/*
+*://*.elcajonrvrentals.com/*
 *://*.energokompressor.kz/*
 *://*.energowatch.hu/*
 *://*.eurasiantactical.de/*
