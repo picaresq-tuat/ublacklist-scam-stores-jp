@@ -49,6 +49,7 @@
 *://*.ghostintheshell-sac2045.jp/*
 *://*.gotojimuki.co.jp/*
 *://*.grabmale-langenbahn.de/*
+*://*.gs-maniac.com/*
 *://*.iicthk.org/*
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
