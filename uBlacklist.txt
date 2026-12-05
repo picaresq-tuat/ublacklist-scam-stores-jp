@@ -54,6 +54,7 @@
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
 *://*.iluka-hwc.com/*
+*://*.indismartdigital.com/*
 *://*.irrigo.no/*
 *://*.it-tool-labo.top/*
 *://*.itojisan.xyz/*
@@ -77,7 +78,6 @@
 *://*.monitor.kantar.com/*
 *://*.my-esthetic.com/*
 *://*.mygolfway.com/*
-*://*.namratasnacks.in/*
 *://*.nichiden-rika.com/*
 *://*.nichinichi.com/*
 *://*.nicolenaworld.com/*

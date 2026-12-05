@@ -111,6 +111,7 @@
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
 *://*.logopedievooriedereen.nl/*
+*://*.machaon.pl/*
 *://*.madelineguide.net/*
 *://*.maghoulacademy.ir/*
 *://*.mahgoub-academy.com/*
@@ -119,6 +120,7 @@
 *://*.manifestlao.com/*
 *://*.marae.de/*
 *://*.marangoniadvocaciainternacional.com/*
+*://*.margrieteshanden.nl/*
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
 *://*.menuoneca.com/*
@@ -152,6 +154,7 @@
 *://*.phoopwintsan.com/*
 *://*.pi.tn/*
 *://*.piwswidnik.pl/*
+*://*.poetika.eu/*
 *://*.promvishivka.by/*
 *://*.qlawyers.ro/*
 *://*.rts49.com/*
