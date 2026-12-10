@@ -43,6 +43,7 @@
 *://*.clickoala.com/*
 *://*.cliquee.ir/*
 *://*.cloud.microsoft/*
+*://*.cooleche.com/*
 *://*.creditfoncier.cm/*
 *://*.cryptonaat.com/*
 *://*.dailymotion.com/*
