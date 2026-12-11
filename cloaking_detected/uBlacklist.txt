@@ -25,6 +25,7 @@
 *://*.anict-mali.com/*
 *://*.apply.ua/*
 *://*.armedfizjo.pl/*
+*://*.asondemanabo.com/*
 *://*.assets-name-innovation.co.jp/*
 *://*.av01.media/*
 *://*.baltimorepositive.com/*
@@ -43,6 +44,7 @@
 *://*.clickoala.com/*
 *://*.cliquee.ir/*
 *://*.cloud.microsoft/*
+*://*.cooleche.com/*
 *://*.creditfoncier.cm/*
 *://*.cryptonaat.com/*
 *://*.dailymotion.com/*
@@ -78,6 +80,7 @@
 *://*.fronius.com/*
 *://*.garcialocation.yt/*
 *://*.gbiz.go.jp/*
+*://*.geodetection-gpr.com/*
 *://*.gloucesterbikeproject.co.uk/*
 *://*.goodmed.ua/*
 *://*.gsss-gh.com/*
@@ -135,6 +138,7 @@
 *://*.mtv-handball.com/*
 *://*.muke.ai/*
 *://*.mustuniversity.tn/*
+*://*.myluxepoint.com/*
 *://*.nailedbeautysherwood.com/*
 *://*.nas-oman.com/*
 *://*.nathanzola.com/*
@@ -184,6 +188,7 @@
 *://*.trustmachineries.com/*
 *://*.tver.jp/*
 *://*.twlatelier.com/*
+*://*.ucoatit.com/*
 *://*.ucp.mg/*
 *://*.umeedinternationalschool.com/*
 *://*.uramauritius.mu/*
@@ -193,4 +198,6 @@
 *://*.watertotsla.com/*
 *://*.web-werben.de/*
 *://*.weinschelassociates.com/*
+*://*.westernagriseeds.com/*
 *://*.zonapers.com/*
+*://*.zuludmc.com/*
