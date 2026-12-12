@@ -25,6 +25,7 @@
 *://*.cadbattaglino.com/*
 *://*.cadenhamproperties.co.uk/*
 *://*.campodopartido.com/*
+*://*.ceramicarchitectures.com/*
 *://*.championsofthefuture.uk/*
 *://*.chinafix.tech/*
 *://*.club535.com/*
@@ -32,6 +33,7 @@
 *://*.corporatelearninguk.com/*
 *://*.cpitech.co.za/*
 *://*.digitalpolicylaw.com/*
+*://*.doujinantena.top/*
 *://*.dreamcity.tr/*
 *://*.dydell.com/*
 *://*.e-coating.jp/*
@@ -111,6 +113,7 @@
 *://*.stealthone.net/*
 *://*.storyorium.com/*
 *://*.surftrip.fr/*
+*://*.syumimania.com/*
 *://*.szolyvaipark.org/*
 *://*.tecai.site/*
 *://*.tequilasunrisefest.com/*

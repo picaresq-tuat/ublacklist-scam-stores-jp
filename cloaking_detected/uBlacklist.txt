@@ -40,6 +40,7 @@
 *://*.c-cesar.com/*
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
+*://*.cdslabpro.fr/*
 *://*.chempion-bel.ru/*
 *://*.clickoala.com/*
 *://*.cliquee.ir/*
@@ -60,6 +61,7 @@
 *://*.ds-cab-ivanoff.com/*
 *://*.e-a-tiles.co.uk/*
 *://*.eabs.ug/*
+*://*.ebmia.org/*
 *://*.ecofaune.org/*
 *://*.econnect.mv/*
 *://*.ecpp.eu/*
@@ -164,6 +166,8 @@
 *://*.poetika.eu/*
 *://*.promvishivka.by/*
 *://*.qlawyers.ro/*
+*://*.rimba-raya.com/*
+*://*.royalyacht.qa/*
 *://*.rts49.com/*
 *://*.sabrinapotvin.com/*
 *://*.sadkon77.ru/*
@@ -176,6 +180,7 @@
 *://*.socialniprace.cz/*
 *://*.sophie-sam.ch/*
 *://*.sportexfit.com/*
+*://*.stels.bg/*
 *://*.stern-werkzeuge.com/*
 *://*.stiledabitare.com/*
 *://*.sugardropit.com/*
