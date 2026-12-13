@@ -17,6 +17,7 @@
 *://*.aca-etterbeek.be/*
 *://*.admin.ph/*
 *://*.afmaracaibo.com/*
+*://*.agnieszkakudela.pl/*
 *://*.albsaer.com/*
 *://*.aldhiyainternational.com/*
 *://*.amnt5888.com/*
@@ -58,6 +59,7 @@
 *://*.dominiquehervouet.com/*
 *://*.donanimhaber.com/*
 *://*.doscrealty.com/*
+*://*.drreefsquarantinedfish.com/*
 *://*.ds-cab-ivanoff.com/*
 *://*.e-a-tiles.co.uk/*
 *://*.eabs.ug/*
@@ -76,6 +78,7 @@
 *://*.femsajtolo.hu/*
 *://*.feuerwehr-liebenburg.de/*
 *://*.fffholidaygiftguide.com/*
+*://*.finelandchem.com/*
 *://*.flamingobeach.holiday/*
 *://*.foodusgroup.com/*
 *://*.frauengesundheit-ueberlingen.de/*
@@ -149,6 +152,7 @@
 *://*.nathanzola.com/*
 *://*.nbkomputer.com/*
 *://*.newdoorfiji.com/*
+*://*.nextwavesafety.com/*
 *://*.notesentinel.com/*
 *://*.novxcloud.com/*
 *://*.oaa.ao/*
@@ -191,6 +195,7 @@
 *://*.techngineers.com/*
 *://*.tendersofyemen.com/*
 *://*.tgg-leer.de/*
+*://*.topcamp.ch/*
 *://*.torahtent.com/*
 *://*.transwellnessinitiative.ca/*
 *://*.trustmachineries.com/*
@@ -207,5 +212,6 @@
 *://*.web-werben.de/*
 *://*.weinschelassociates.com/*
 *://*.westernagriseeds.com/*
+*://*.xiaobingxitong.com/*
 *://*.zonapers.com/*
 *://*.zuludmc.com/*

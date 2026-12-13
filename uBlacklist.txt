@@ -94,6 +94,7 @@
 *://*.paresisauction.com/*
 *://*.pb909.com/*
 *://*.pc-buybyestore.com/*
+*://*.picclick.de/*
 *://*.projectweb.cloud/*
 *://*.rafie.cloud/*
 *://*.reigersburgh.nl/*
