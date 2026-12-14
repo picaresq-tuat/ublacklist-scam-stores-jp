@@ -15,6 +15,7 @@
 *://*.aboveandbeyond.group/*
 *://*.abubshait.family/*
 *://*.aca-etterbeek.be/*
+*://*.adam.es/*
 *://*.admin.ph/*
 *://*.afmaracaibo.com/*
 *://*.agnieszkakudela.pl/*
@@ -94,8 +95,10 @@
 *://*.helgaly.com/*
 *://*.hitachi-solutions.co.jp/*
 *://*.hoberg-reiche.de/*
+*://*.hoplacircus.fr/*
 *://*.idahomeconcreteepoxyandstain.com/*
 *://*.iifscindia.com/*
+*://*.imitchkappers.com/*
 *://*.innergie.com/*
 *://*.jannyscott.com/*
 *://*.jorudan.co.jp/*
@@ -122,6 +125,7 @@
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
 *://*.logopedievooriedereen.nl/*
+*://*.lossmci.com/*
 *://*.machaon.pl/*
 *://*.madelineguide.net/*
 *://*.maghoulacademy.ir/*
@@ -132,6 +136,7 @@
 *://*.marae.de/*
 *://*.marangoniadvocaciainternacional.com/*
 *://*.margrieteshanden.nl/*
+*://*.markmonitor.com/*
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
 *://*.menuoneca.com/*
@@ -145,6 +150,7 @@
 *://*.moomoo.com/*
 *://*.mtv-handball.com/*
 *://*.muke.ai/*
+*://*.musicalesbucaramanga.com/*
 *://*.mustuniversity.tn/*
 *://*.myluxepoint.com/*
 *://*.nailedbeautysherwood.com/*
@@ -170,7 +176,11 @@
 *://*.poetika.eu/*
 *://*.promvishivka.by/*
 *://*.qlawyers.ro/*
+*://*.rebelsessions.com/*
+*://*.rentadecarpascdmx.com/*
+*://*.richter-speaker.com/*
 *://*.rimba-raya.com/*
+*://*.rotomodstore.com/*
 *://*.royalyacht.qa/*
 *://*.rts49.com/*
 *://*.sabrinapotvin.com/*
@@ -194,6 +204,7 @@
 *://*.tcha.jp/*
 *://*.techngineers.com/*
 *://*.tendersofyemen.com/*
+*://*.testmatick.com/*
 *://*.tgg-leer.de/*
 *://*.topcamp.ch/*
 *://*.torahtent.com/*

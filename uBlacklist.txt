@@ -47,6 +47,7 @@
 *://*.finances.bj/*
 *://*.floridatoyshows.com/*
 *://*.foothillmontessori.com/*
+*://*.fptb.edu.ng/*
 *://*.gadgetdai.com/*
 *://*.gailing-druck.de/*
 *://*.gerabnationalenterprises.com/*
