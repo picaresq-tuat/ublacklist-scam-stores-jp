@@ -20,6 +20,7 @@
 *://*.av01.tv/*
 *://*.beignet-tokyo.jp/*
 *://*.best-style.co.jp/*
+*://*.bigban.jp/*
 *://*.bobbysfashions.com/*
 *://*.buurtpreventiewernhoutsburg.nl/*
 *://*.cadbattaglino.com/*
@@ -47,7 +48,9 @@
 *://*.finances.bj/*
 *://*.floridatoyshows.com/*
 *://*.foothillmontessori.com/*
+*://*.foto-freude.com/*
 *://*.fptb.edu.ng/*
+*://*.fwee.jp/*
 *://*.gadgetdai.com/*
 *://*.gailing-druck.de/*
 *://*.gerabnationalenterprises.com/*
@@ -90,6 +93,7 @@
 *://*.niva.skin/*
 *://*.office-ichiba.com/*
 *://*.omocoro.jp/*
+*://*.onlyoneclub.jp/*
 *://*.orelcbt.com/*
 *://*.paolocodeluppi.com/*
 *://*.paresisauction.com/*

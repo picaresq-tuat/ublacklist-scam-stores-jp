@@ -124,6 +124,7 @@
 *://*.levende-skog.no/*
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
+*://*.limpar.cz/*
 *://*.logopedievooriedereen.nl/*
 *://*.lossmci.com/*
 *://*.machaon.pl/*
@@ -191,6 +192,7 @@
 *://*.seafoodbysykes.com/*
 *://*.seaqmep.com/*
 *://*.shahaliagro.com/*
+*://*.sicilyholidayhome.com/*
 *://*.socialniprace.cz/*
 *://*.sophie-sam.ch/*
 *://*.sportexfit.com/*
@@ -206,6 +208,7 @@
 *://*.tendersofyemen.com/*
 *://*.testmatick.com/*
 *://*.tgg-leer.de/*
+*://*.tmjaneda.hu/*
 *://*.topcamp.ch/*
 *://*.torahtent.com/*
 *://*.transwellnessinitiative.ca/*
@@ -218,6 +221,7 @@
 *://*.uramauritius.mu/*
 *://*.ventagringa.com/*
 *://*.ventures.pk/*
+*://*.videomaxfilms.ru/*
 *://*.volgamed34.ru/*
 *://*.watertotsla.com/*
 *://*.web-werben.de/*

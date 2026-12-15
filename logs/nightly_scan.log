@@ -366,3 +366,10 @@
   blocked=4 hold=13 dismissed=68 whitelisted=36
   uBlacklist.txt: published=0 already_listed=91 published_total=91 removed=0 pending_confirmation=0 reconfirmed=0 released=0 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=202 cloaking_added=11
   manual_candidates: checked=206 promoted=1
+
+[2026-12-16T04:30+09:00] night=2026-12-16 mode=publish
+  queries=1 empty_queries=2 engine_failures=2
+  domains_found=203 new_domains=53 aborted=False
+  blocked=0 hold=5 dismissed=48 whitelisted=27
+  uBlacklist.txt: published=4 already_listed=91 published_total=95 removed=0 pending_confirmation=4 reconfirmed=4 released=0 excluded_permanent_shape=2 would_publish=0 expired=1 cloaking_holds=206 cloaking_added=4
+  manual_candidates: checked=206 promoted=0
