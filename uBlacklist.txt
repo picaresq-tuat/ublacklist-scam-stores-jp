@@ -55,6 +55,7 @@
 *://*.gotojimuki.co.jp/*
 *://*.grabmale-langenbahn.de/*
 *://*.gs-maniac.com/*
+*://*.horecapg.com/*
 *://*.iicthk.org/*
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
@@ -66,6 +67,7 @@
 *://*.iziappx.com/*
 *://*.japanes-girl.jp/*
 *://*.kalamasz-ksiegowosc.pl/*
+*://*.kansaijimuki.jp/*
 *://*.karnikdentalclinic.com/*
 *://*.kingram.jp/*
 *://*.kixi.jp/*
