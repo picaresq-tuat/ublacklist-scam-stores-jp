@@ -30,6 +30,7 @@
 *://*.asondemanabo.com/*
 *://*.assets-name-innovation.co.jp/*
 *://*.av01.media/*
+*://*.az-handy.berlin/*
 *://*.baltimorepositive.com/*
 *://*.betterhomesal.com/*
 *://*.bingobongolearning.com/*
@@ -60,6 +61,7 @@
 *://*.dominiquehervouet.com/*
 *://*.donanimhaber.com/*
 *://*.doscrealty.com/*
+*://*.drmojganazadkhah.com/*
 *://*.drreefsquarantinedfish.com/*
 *://*.ds-cab-ivanoff.com/*
 *://*.e-a-tiles.co.uk/*
@@ -67,6 +69,7 @@
 *://*.ebmia.org/*
 *://*.ecofaune.org/*
 *://*.econnect.mv/*
+*://*.ecosaseed.org/*
 *://*.ecpp.eu/*
 *://*.eden-europe.eu/*
 *://*.elcajonrvrentals.com/*
@@ -84,6 +87,7 @@
 *://*.foodusgroup.com/*
 *://*.frauengesundheit-ueberlingen.de/*
 *://*.fronius.com/*
+*://*.futsalhavirov.cz/*
 *://*.garcialocation.yt/*
 *://*.gbiz.go.jp/*
 *://*.geodetection-gpr.com/*
@@ -96,6 +100,7 @@
 *://*.hitachi-solutions.co.jp/*
 *://*.hoberg-reiche.de/*
 *://*.hoplacircus.fr/*
+*://*.hovedstadens-revisionshus.dk/*
 *://*.idahomeconcreteepoxyandstain.com/*
 *://*.iifscindia.com/*
 *://*.imitchkappers.com/*
@@ -125,6 +130,7 @@
 *://*.libdo-immo.com/*
 *://*.limo-deal.de/*
 *://*.limpar.cz/*
+*://*.lineproindia.com/*
 *://*.logopedievooriedereen.nl/*
 *://*.lossmci.com/*
 *://*.machaon.pl/*
@@ -141,6 +147,7 @@
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
 *://*.menuoneca.com/*
+*://*.metje.com/*
 *://*.mimoza.bg/*
 *://*.missav.run/*
 *://*.mobilemrcs.org/*
@@ -168,6 +175,7 @@
 *://*.openclassrooms.com/*
 *://*.ophmn.com/*
 *://*.optimizaralojamiento.com/*
+*://*.oubvrn.ru/*
 *://*.parade-teine.com/*
 *://*.parkandfieldchicago.com/*
 *://*.parsenursing.ir/*
@@ -194,10 +202,12 @@
 *://*.shahaliagro.com/*
 *://*.sicilyholidayhome.com/*
 *://*.socialniprace.cz/*
+*://*.sonceboz.ch/*
 *://*.sophie-sam.ch/*
 *://*.sportexfit.com/*
 *://*.stels.bg/*
 *://*.stern-werkzeuge.com/*
+*://*.stewardwomen.org/*
 *://*.stiledabitare.com/*
 *://*.sugardropit.com/*
 *://*.sunmold.com/*
