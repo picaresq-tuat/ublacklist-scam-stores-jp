@@ -32,6 +32,7 @@
 *://*.corporatelearninguk.com/*
 *://*.cpitech.co.za/*
 *://*.digitalpolicylaw.com/*
+*://*.doujinantena.net/*
 *://*.doujinantena.top/*
 *://*.dydell.com/*
 *://*.e-coating.jp/*
@@ -119,12 +120,12 @@
 *://*.szolyvaipark.org/*
 *://*.tabiris.com/*
 *://*.tecai.site/*
+*://*.teikokuink.com/*
 *://*.tequilasunrisefest.com/*
 *://*.thewdstore.com/*
 *://*.tipstour.net/*
 *://*.tokashiki.info/*
 *://*.top-dienst.ch/*
-*://*.tuncayhafriyatbodrum.com/*
 *://*.u15dvdinfo.com/*
 *://*.universellpos.com/*
 *://*.upakarma.eu/*

@@ -17,6 +17,7 @@
 *://*.aca-etterbeek.be/*
 *://*.adam.es/*
 *://*.admin.ph/*
+*://*.adriaticbank.rs/*
 *://*.afmaracaibo.com/*
 *://*.agnieszkakudela.pl/*
 *://*.albsaer.com/*
@@ -134,6 +135,7 @@
 *://*.logopedievooriedereen.nl/*
 *://*.lossmci.com/*
 *://*.machaon.pl/*
+*://*.madagascar-tourisme.com/*
 *://*.madelineguide.net/*
 *://*.maghoulacademy.ir/*
 *://*.mahgoub-academy.com/*
