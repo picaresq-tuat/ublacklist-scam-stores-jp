@@ -9,7 +9,6 @@
 
 ## Hermes nightly
 *://*.68gb.wiki/*
-*://*.achievia.com/*
 *://*.adipap.eu/*
 *://*.afriquedeslibertes.org/*
 *://*.ajscatfishstation.com/*
@@ -20,6 +19,7 @@
 *://*.av01.tv/*
 *://*.beignet-tokyo.jp/*
 *://*.best-style.co.jp/*
+*://*.bigban.jp/*
 *://*.bobbysfashions.com/*
 *://*.buurtpreventiewernhoutsburg.nl/*
 *://*.cadbattaglino.com/*
@@ -29,12 +29,11 @@
 *://*.championsofthefuture.uk/*
 *://*.chinafix.tech/*
 *://*.club535.com/*
-*://*.connectiot.org/*
 *://*.corporatelearninguk.com/*
 *://*.cpitech.co.za/*
 *://*.digitalpolicylaw.com/*
+*://*.doujinantena.net/*
 *://*.doujinantena.top/*
-*://*.dreamcity.tr/*
 *://*.dydell.com/*
 *://*.e-coating.jp/*
 *://*.elektrotekcai.com/*
@@ -46,6 +45,9 @@
 *://*.finances.bj/*
 *://*.floridatoyshows.com/*
 *://*.foothillmontessori.com/*
+*://*.foto-freude.com/*
+*://*.fptb.edu.ng/*
+*://*.fwee.jp/*
 *://*.gadgetdai.com/*
 *://*.gailing-druck.de/*
 *://*.gerabnationalenterprises.com/*
@@ -53,6 +55,7 @@
 *://*.gotojimuki.co.jp/*
 *://*.grabmale-langenbahn.de/*
 *://*.gs-maniac.com/*
+*://*.horecapg.com/*
 *://*.iicthk.org/*
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
@@ -64,11 +67,11 @@
 *://*.iziappx.com/*
 *://*.japanes-girl.jp/*
 *://*.kalamasz-ksiegowosc.pl/*
+*://*.kansaijimuki.jp/*
 *://*.karnikdentalclinic.com/*
 *://*.kingram.jp/*
 *://*.kixi.jp/*
 *://*.knoxfiscalcourt.com/*
-*://*.kon-fishing.com/*
 *://*.lesclefsdor.org/*
 *://*.lets-play-2.com/*
 *://*.loipoldhof.com/*
@@ -84,15 +87,15 @@
 *://*.nichiden-rika.com/*
 *://*.nichinichi.com/*
 *://*.nicolenaworld.com/*
-*://*.niva.skin/*
+*://*.niida.jp/*
 *://*.office-ichiba.com/*
 *://*.omocoro.jp/*
-*://*.orelcbt.com/*
+*://*.onlyoneclub.jp/*
 *://*.paolocodeluppi.com/*
 *://*.paresisauction.com/*
 *://*.pb909.com/*
 *://*.pc-buybyestore.com/*
-*://*.projectweb.cloud/*
+*://*.picclick.de/*
 *://*.rafie.cloud/*
 *://*.reigersburgh.nl/*
 *://*.renkindo.com/*
@@ -113,13 +116,14 @@
 *://*.surftrip.fr/*
 *://*.syumimania.com/*
 *://*.szolyvaipark.org/*
+*://*.tabiris.com/*
 *://*.tecai.site/*
+*://*.teikokuink.com/*
 *://*.tequilasunrisefest.com/*
 *://*.thewdstore.com/*
 *://*.tipstour.net/*
 *://*.tokashiki.info/*
 *://*.top-dienst.ch/*
-*://*.tuncayhafriyatbodrum.com/*
 *://*.u15dvdinfo.com/*
 *://*.universellpos.com/*
 *://*.upakarma.eu/*
