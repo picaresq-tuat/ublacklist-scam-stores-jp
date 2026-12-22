@@ -90,6 +90,7 @@
 *://*.nichinichi.com/*
 *://*.nicolenaworld.com/*
 *://*.niida.jp/*
+*://*.nokotudolife.com/*
 *://*.office-ichiba.com/*
 *://*.omocoro.jp/*
 *://*.onlyoneclub.jp/*

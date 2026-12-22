@@ -120,7 +120,9 @@
 *://*.kotobuki-genboku.com/*
 *://*.krishnagrafix.com/*
 *://*.krs-recruitment.com/*
+*://*.krukterm.pl/*
 *://*.kundalishastra.com/*
+*://*.lampya.net/*
 *://*.lanamequipmentfinance.com/*
 *://*.laravellive.pk/*
 *://*.launchtech.in/*
@@ -178,6 +180,7 @@
 *://*.ophmn.com/*
 *://*.optimizaralojamiento.com/*
 *://*.oubvrn.ru/*
+*://*.panoramarevue.org/*
 *://*.parade-teine.com/*
 *://*.parkandfieldchicago.com/*
 *://*.parsenursing.ir/*
