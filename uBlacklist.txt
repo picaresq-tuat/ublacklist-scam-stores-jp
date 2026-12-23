@@ -18,6 +18,7 @@
 *://*.auszeit-theresablank.de/*
 *://*.av01.tv/*
 *://*.beignet-tokyo.jp/*
+*://*.bereketnaturals.com/*
 *://*.best-style.co.jp/*
 *://*.bigban.jp/*
 *://*.bobbysfashions.com/*
@@ -39,6 +40,7 @@
 *://*.elektrotekcai.com/*
 *://*.elibom.net/*
 *://*.elohimmusic.store/*
+*://*.equitacionemocional.com/*
 *://*.estesmadine.com/*
 *://*.evan.travel/*
 *://*.ezoe-clinic.com/*
@@ -51,6 +53,7 @@
 *://*.fwee.jp/*
 *://*.gadgetdai.com/*
 *://*.gailing-druck.de/*
+*://*.geckocarcare.com/*
 *://*.gerabnationalenterprises.com/*
 *://*.ghostintheshell-sac2045.jp/*
 *://*.gotojimuki.co.jp/*
@@ -76,6 +79,7 @@
 *://*.lesclefsdor.org/*
 *://*.lets-play-2.com/*
 *://*.loipoldhof.com/*
+*://*.lolitabosch.com/*
 *://*.lundi.is/*
 *://*.matsumasabog.com/*
 *://*.mavenbrain.com/*
@@ -99,7 +103,6 @@
 *://*.pb909.com/*
 *://*.pc-buybyestore.com/*
 *://*.picclick.de/*
-*://*.rafie.cloud/*
 *://*.reigersburgh.nl/*
 *://*.renkindo.com/*
 *://*.rosecokontrol.ru/*

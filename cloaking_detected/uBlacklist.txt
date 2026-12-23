@@ -22,6 +22,7 @@
 *://*.agnieszkakudela.pl/*
 *://*.albsaer.com/*
 *://*.aldhiyainternational.com/*
+*://*.alphahouseinc.org/*
 *://*.amnt5888.com/*
 *://*.ampcuscyber.com/*
 *://*.amwajalmasharia.sa/*
@@ -199,6 +200,7 @@
 *://*.rts49.com/*
 *://*.sabrinapotvin.com/*
 *://*.sadkon77.ru/*
+*://*.salemalmaskari.com/*
 *://*.sammatthewman.com/*
 *://*.santoamaro.com/*
 *://*.scuolapescarini.it/*
@@ -227,6 +229,7 @@
 *://*.topcamp.ch/*
 *://*.torahtent.com/*
 *://*.townwork.net/*
+*://*.transclinique.com/*
 *://*.transwellnessinitiative.ca/*
 *://*.trustmachineries.com/*
 *://*.tver.jp/*
