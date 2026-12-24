@@ -84,6 +84,7 @@
 *://*.matsumasabog.com/*
 *://*.mavenbrain.com/*
 *://*.meso-aesthetik-berlin.de/*
+*://*.mieux.com/*
 *://*.mingeikan-osaka.or.jp/*
 *://*.minto.tech/*
 *://*.mituyahome.co.jp/*
@@ -131,6 +132,7 @@
 *://*.tokashiki.info/*
 *://*.top-dienst.ch/*
 *://*.u15dvdinfo.com/*
+*://*.unipolreggiocalabria.com/*
 *://*.universellpos.com/*
 *://*.upakarma.eu/*
 *://*.vijverwinkel.com/*

@@ -103,6 +103,7 @@
 *://*.hoberg-reiche.de/*
 *://*.hoplacircus.fr/*
 *://*.hovedstadens-revisionshus.dk/*
+*://*.hoyoverse.com/*
 *://*.idahomeconcreteepoxyandstain.com/*
 *://*.iifscindia.com/*
 *://*.imitchkappers.com/*
