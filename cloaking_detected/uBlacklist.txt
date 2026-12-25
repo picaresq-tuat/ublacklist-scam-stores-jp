@@ -59,6 +59,7 @@
 *://*.despondentserenity.com/*
 *://*.diagakbari.com/*
 *://*.dienlanhminhdang.com/*
+*://*.dizigone.vn/*
 *://*.dmdhakamanpower.com/*
 *://*.dominiquehervouet.com/*
 *://*.donanimhaber.com/*
@@ -84,6 +85,7 @@
 *://*.femsajtolo.hu/*
 *://*.feuerwehr-liebenburg.de/*
 *://*.fffholidaygiftguide.com/*
+*://*.fibrebondindustries.com/*
 *://*.finelandchem.com/*
 *://*.flamingobeach.holiday/*
 *://*.foodusgroup.com/*
@@ -137,6 +139,7 @@
 *://*.limpar.cz/*
 *://*.lineproindia.com/*
 *://*.logopedievooriedereen.nl/*
+*://*.lornadoonedental.co.uk/*
 *://*.lossmci.com/*
 *://*.machaon.pl/*
 *://*.madagascar-tourisme.com/*
@@ -201,12 +204,14 @@
 *://*.rts49.com/*
 *://*.sabrinapotvin.com/*
 *://*.sadkon77.ru/*
+*://*.sahityaras.com/*
 *://*.salemalmaskari.com/*
 *://*.sammatthewman.com/*
 *://*.santoamaro.com/*
 *://*.scuolapescarini.it/*
 *://*.seafoodbysykes.com/*
 *://*.seaqmep.com/*
+*://*.setweb.it/*
 *://*.shahaliagro.com/*
 *://*.sicilyholidayhome.com/*
 *://*.socialniprace.cz/*
@@ -217,6 +222,7 @@
 *://*.stern-werkzeuge.com/*
 *://*.stewardwomen.org/*
 *://*.stiledabitare.com/*
+*://*.studio-grad.ru/*
 *://*.sugardropit.com/*
 *://*.sunmold.com/*
 *://*.sunstar-travel.ru/*

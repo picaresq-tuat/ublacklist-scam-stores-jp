@@ -140,6 +140,5 @@
 *://*.windsormobiletyrefitting.co.uk/*
 *://*.workingkawamoto.com/*
 *://*.yahoo.jp/*
-*://*.yilmazturknalburiye.com/*
 *://*.yorissociety.com/*
 *://*.zwillingsglueck.com/*
