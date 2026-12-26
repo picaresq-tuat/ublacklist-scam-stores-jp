@@ -33,6 +33,7 @@
 *://*.corporatelearninguk.com/*
 *://*.cpitech.co.za/*
 *://*.digitalpolicylaw.com/*
+*://*.doslabo.com/*
 *://*.doujinantena.net/*
 *://*.doujinantena.top/*
 *://*.dydell.com/*
@@ -103,6 +104,7 @@
 *://*.paresisauction.com/*
 *://*.pb909.com/*
 *://*.pc-buybyestore.com/*
+*://*.peopleport.jp/*
 *://*.picclick.de/*
 *://*.reigersburgh.nl/*
 *://*.renkindo.com/*

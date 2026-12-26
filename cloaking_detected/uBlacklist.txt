@@ -100,6 +100,7 @@
 *://*.gsss-gh.com/*
 *://*.hairroomcozy.com/*
 *://*.hannaczajkowska.pl/*
+*://*.harbourtraders.in/*
 *://*.helgaly.com/*
 *://*.hitachi-solutions.co.jp/*
 *://*.hoberg-reiche.de/*
@@ -118,6 +119,7 @@
 *://*.kdvirtualsupport.co.uk/*
 *://*.khaata.app/*
 *://*.khcaa.com/*
+*://*.kidsroomabout.pl/*
 *://*.kidstalentawards.ao/*
 *://*.kojorestaurant.com/*
 *://*.kortekbilisim.com/*
@@ -153,6 +155,7 @@
 *://*.marangoniadvocaciainternacional.com/*
 *://*.margrieteshanden.nl/*
 *://*.markmonitor.com/*
+*://*.mascaret-partners.com/*
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
 *://*.menuoneca.com/*
@@ -195,6 +198,7 @@
 *://*.poetika.eu/*
 *://*.promvishivka.by/*
 *://*.qlawyers.ro/*
+*://*.ratelgeneve.com/*
 *://*.rebelsessions.com/*
 *://*.rentadecarpascdmx.com/*
 *://*.richter-speaker.com/*
@@ -217,6 +221,7 @@
 *://*.socialniprace.cz/*
 *://*.sonceboz.ch/*
 *://*.sophie-sam.ch/*
+*://*.soularinnovations.com/*
 *://*.sportexfit.com/*
 *://*.stels.bg/*
 *://*.stern-werkzeuge.com/*
