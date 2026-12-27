@@ -15,6 +15,7 @@
 *://*.aboveandbeyond.group/*
 *://*.abubshait.family/*
 *://*.aca-etterbeek.be/*
+*://*.accionsierranevada.org/*
 *://*.adam.es/*
 *://*.admin.ph/*
 *://*.adriaticbank.rs/*
@@ -89,12 +90,14 @@
 *://*.finelandchem.com/*
 *://*.flamingobeach.holiday/*
 *://*.foodusgroup.com/*
+*://*.fos-haar.de/*
 *://*.frauengesundheit-ueberlingen.de/*
 *://*.fronius.com/*
 *://*.futsalhavirov.cz/*
 *://*.garcialocation.yt/*
 *://*.gbiz.go.jp/*
 *://*.geodetection-gpr.com/*
+*://*.getspool.com/*
 *://*.gloucesterbikeproject.co.uk/*
 *://*.goodmed.ua/*
 *://*.gsss-gh.com/*
@@ -112,6 +115,7 @@
 *://*.imitchkappers.com/*
 *://*.innergie.com/*
 *://*.jannyscott.com/*
+*://*.jatron.pl/*
 *://*.jorudan.co.jp/*
 *://*.josyn.org/*
 *://*.journalhi.com/*
@@ -182,6 +186,7 @@
 *://*.notesentinel.com/*
 *://*.novxcloud.com/*
 *://*.oaa.ao/*
+*://*.omdedobben.nl/*
 *://*.ommultispecialityanddental.com/*
 *://*.omomakay.com/*
 *://*.openclassrooms.com/*
