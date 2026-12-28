@@ -106,6 +106,7 @@
 *://*.pc-buybyestore.com/*
 *://*.peopleport.jp/*
 *://*.picclick.de/*
+*://*.picclick.it/*
 *://*.reigersburgh.nl/*
 *://*.renkindo.com/*
 *://*.rosecokontrol.ru/*

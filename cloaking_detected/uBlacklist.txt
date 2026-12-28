@@ -44,6 +44,7 @@
 *://*.bonaventurelab.com/*
 *://*.borradailetrust.com/*
 *://*.c-cesar.com/*
+*://*.cabinet-medical-charmey.ch/*
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
 *://*.cdslabpro.fr/*
