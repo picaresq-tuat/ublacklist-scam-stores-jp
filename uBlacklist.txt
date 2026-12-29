@@ -104,6 +104,7 @@
 *://*.paresisauction.com/*
 *://*.pb909.com/*
 *://*.pc-buybyestore.com/*
+*://*.pc-win10.net/*
 *://*.peopleport.jp/*
 *://*.picclick.de/*
 *://*.picclick.it/*

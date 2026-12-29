@@ -30,11 +30,13 @@
 *://*.anict-mali.com/*
 *://*.apply.ua/*
 *://*.armedfizjo.pl/*
+*://*.arquitectosdeceuta.com/*
 *://*.asondemanabo.com/*
 *://*.assets-name-innovation.co.jp/*
 *://*.av01.media/*
 *://*.az-handy.berlin/*
 *://*.baltimorepositive.com/*
+*://*.bbqboat.fr/*
 *://*.betterhomesal.com/*
 *://*.bingobongolearning.com/*
 *://*.blackairclari.net/*
@@ -45,9 +47,11 @@
 *://*.borradailetrust.com/*
 *://*.c-cesar.com/*
 *://*.cabinet-medical-charmey.ch/*
+*://*.caremarketingagency.co.uk/*
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
 *://*.cdslabpro.fr/*
+*://*.chappe.net/*
 *://*.chempion-bel.ru/*
 *://*.clickoala.com/*
 *://*.cliquee.ir/*
@@ -89,12 +93,14 @@
 *://*.fffholidaygiftguide.com/*
 *://*.fibrebondindustries.com/*
 *://*.finelandchem.com/*
+*://*.fkpv.de/*
 *://*.flamingobeach.holiday/*
 *://*.foodusgroup.com/*
 *://*.fos-haar.de/*
 *://*.frauengesundheit-ueberlingen.de/*
 *://*.fronius.com/*
 *://*.futsalhavirov.cz/*
+*://*.gangkofen-hotel.de/*
 *://*.garcialocation.yt/*
 *://*.gbiz.go.jp/*
 *://*.geodetection-gpr.com/*
@@ -108,12 +114,14 @@
 *://*.helgaly.com/*
 *://*.hitachi-solutions.co.jp/*
 *://*.hoberg-reiche.de/*
+*://*.hooliestudio.fr/*
 *://*.hoplacircus.fr/*
 *://*.hovedstadens-revisionshus.dk/*
 *://*.hoyoverse.com/*
 *://*.idahomeconcreteepoxyandstain.com/*
 *://*.iifscindia.com/*
 *://*.imitchkappers.com/*
+*://*.infanta-salon.ru/*
 *://*.innergie.com/*
 *://*.jannyscott.com/*
 *://*.jatron.pl/*
@@ -146,6 +154,7 @@
 *://*.limpar.cz/*
 *://*.lineproindia.com/*
 *://*.logopedievooriedereen.nl/*
+*://*.loriini.pl/*
 *://*.lornadoonedental.co.uk/*
 *://*.lossmci.com/*
 *://*.machaon.pl/*
@@ -163,6 +172,7 @@
 *://*.mascaret-partners.com/*
 *://*.mastersolut.com/*
 *://*.mediamentra.com/*
+*://*.medikol.hr/*
 *://*.menuoneca.com/*
 *://*.metje.com/*
 *://*.mimoza.bg/*
@@ -223,6 +233,7 @@
 *://*.seaqmep.com/*
 *://*.setweb.it/*
 *://*.shahaliagro.com/*
+*://*.sibirskie-podarki.ru/*
 *://*.sicilyholidayhome.com/*
 *://*.socialniprace.cz/*
 *://*.sonceboz.ch/*
@@ -244,6 +255,7 @@
 *://*.testmatick.com/*
 *://*.tgg-leer.de/*
 *://*.tmjaneda.hu/*
+*://*.toomaminerals.com/*
 *://*.topcamp.ch/*
 *://*.torahtent.com/*
 *://*.townwork.net/*
