@@ -19,6 +19,7 @@
 *://*.adam.es/*
 *://*.admin.ph/*
 *://*.adriaticbank.rs/*
+*://*.advocatenkantoornoord.nl/*
 *://*.afmaracaibo.com/*
 *://*.agnieszkakudela.pl/*
 *://*.albsaer.com/*
@@ -110,6 +111,7 @@
 *://*.gsss-gh.com/*
 *://*.hairroomcozy.com/*
 *://*.hannaczajkowska.pl/*
+*://*.hapox.nl/*
 *://*.harbourtraders.in/*
 *://*.helgaly.com/*
 *://*.hitachi-solutions.co.jp/*
@@ -120,6 +122,7 @@
 *://*.hoyoverse.com/*
 *://*.idahomeconcreteepoxyandstain.com/*
 *://*.iifscindia.com/*
+*://*.imanwatch.ir/*
 *://*.imitchkappers.com/*
 *://*.infanta-salon.ru/*
 *://*.innergie.com/*
@@ -160,6 +163,7 @@
 *://*.machaon.pl/*
 *://*.madagascar-tourisme.com/*
 *://*.madelineguide.net/*
+*://*.maderascv.cl/*
 *://*.maghoulacademy.ir/*
 *://*.mahgoub-academy.com/*
 *://*.mangadex.org/*
@@ -188,9 +192,11 @@
 *://*.musicalesbucaramanga.com/*
 *://*.mustuniversity.tn/*
 *://*.myluxepoint.com/*
+*://*.myway-english.it/*
 *://*.nailedbeautysherwood.com/*
 *://*.nas-oman.com/*
 *://*.nathanzola.com/*
+*://*.naturholzwerk.com/*
 *://*.nbkomputer.com/*
 *://*.newdoorfiji.com/*
 *://*.nextwavesafety.com/*
@@ -212,6 +218,7 @@
 *://*.pi.tn/*
 *://*.piwswidnik.pl/*
 *://*.poetika.eu/*
+*://*.pristav-pmr.ru/*
 *://*.promvishivka.by/*
 *://*.qlawyers.ro/*
 *://*.ratelgeneve.com/*
@@ -248,6 +255,7 @@
 *://*.sugardropit.com/*
 *://*.sunmold.com/*
 *://*.sunstar-travel.ru/*
+*://*.t5.cz/*
 *://*.talys.mg/*
 *://*.tcha.jp/*
 *://*.techngineers.com/*

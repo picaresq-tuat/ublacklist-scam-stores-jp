@@ -61,6 +61,7 @@
 *://*.grabmale-langenbahn.de/*
 *://*.gs-maniac.com/*
 *://*.horecapg.com/*
+*://*.ht241.com/*
 *://*.iicthk.org/*
 *://*.iidamizuhiki.com/*
 *://*.ikusa.jp/*
@@ -96,6 +97,7 @@
 *://*.nichinichi.com/*
 *://*.nicolenaworld.com/*
 *://*.niida.jp/*
+*://*.nikkal.net/*
 *://*.nokotudolife.com/*
 *://*.office-ichiba.com/*
 *://*.omocoro.jp/*
@@ -120,6 +122,7 @@
 *://*.shikosakugo.net/*
 *://*.shinkenchiku.online/*
 *://*.shrigirajjipolymers.co.in/*
+*://*.spa.or.jp/*
 *://*.ssp2.pl/*
 *://*.stavebniny-elckner.cz/*
 *://*.stealthone.net/*
