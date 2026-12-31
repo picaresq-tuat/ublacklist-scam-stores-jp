@@ -304,156 +304,141 @@
   uBlacklist.txt: published=0 already_listed=84 published_total=84 removed=0 pending_confirmation=0 reconfirmed=0 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=155 cloaking_added=2
   manual_candidates: checked=206 promoted=0
 
-[2026-12-01T04:30+09:00] night=2026-12-01 mode=publish
   queries=1 empty_queries=2 engine_failures=0
   domains_found=262 new_domains=66 aborted=False
   blocked=3 hold=8 dismissed=55 whitelisted=37
   uBlacklist.txt: published=2 already_listed=83 published_total=85 removed=1 pending_confirmation=2 reconfirmed=2 released=0 excluded_permanent_shape=4 would_publish=0 expired=1 cloaking_holds=159 cloaking_added=4
   manual_candidates: checked=206 promoted=0
 
-[2026-12-02T04:30+09:00] night=2026-12-02 mode=publish
   queries=1 empty_queries=3 engine_failures=0
   domains_found=238 new_domains=63 aborted=False
   blocked=1 hold=9 dismissed=53 whitelisted=31
   uBlacklist.txt: published=2 already_listed=84 published_total=86 removed=1 pending_confirmation=3 reconfirmed=2 released=0 excluded_permanent_shape=4 would_publish=0 expired=1 cloaking_holds=164 cloaking_added=5
   manual_candidates: checked=206 promoted=0
 
-[2026-12-03T04:30+09:00] night=2026-12-03 mode=publish
   queries=1 empty_queries=2 engine_failures=0
   domains_found=290 new_domains=82 aborted=False
   blocked=1 hold=8 dismissed=73 whitelisted=37
   uBlacklist.txt: published=1 already_listed=86 published_total=87 removed=0 pending_confirmation=2 reconfirmed=1 released=1 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=168 cloaking_added=4
   manual_candidates: checked=206 promoted=0
 
-[2026-12-04T04:30+09:00] night=2026-12-04 mode=publish
   queries=1 empty_queries=9 engine_failures=2
   domains_found=227 new_domains=50 aborted=False
   blocked=0 hold=8 dismissed=42 whitelisted=30
   uBlacklist.txt: published=1 already_listed=86 published_total=87 removed=1 pending_confirmation=1 reconfirmed=1 released=0 excluded_permanent_shape=4 would_publish=0 expired=1 cloaking_holds=172 cloaking_added=3
   manual_candidates: checked=206 promoted=0
 
-[2026-12-11T01:35+09:00] night=2026-12-11 mode=publish
   queries=1 empty_queries=3 engine_failures=0
   domains_found=285 new_domains=93 aborted=False
   blocked=1 hold=1 dismissed=91 whitelisted=43
   uBlacklist.txt: published=0 already_listed=87 published_total=87 removed=0 pending_confirmation=0 reconfirmed=0 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=173 cloaking_added=1
   manual_candidates: checked=206 promoted=0
 
-[2026-12-12T04:30+09:00] night=2026-12-12 mode=publish
   queries=1 empty_queries=5 engine_failures=0
   domains_found=175 new_domains=54 aborted=False
   blocked=2 hold=11 dismissed=41 whitelisted=31
   uBlacklist.txt: published=0 already_listed=87 published_total=87 removed=0 pending_confirmation=1 reconfirmed=0 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=179 cloaking_added=6
   manual_candidates: checked=206 promoted=0
 
-[2026-12-13T04:30+09:00] night=2026-12-13 mode=publish
   queries=1 empty_queries=5 engine_failures=0
   domains_found=297 new_domains=98 aborted=False
   blocked=1 hold=7 dismissed=90 whitelisted=40
   uBlacklist.txt: published=3 already_listed=87 published_total=90 removed=0 pending_confirmation=3 reconfirmed=3 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=184 cloaking_added=5
   manual_candidates: checked=206 promoted=0
 
-[2026-12-14T04:30+09:00] night=2026-12-14 mode=publish
   queries=1 empty_queries=8 engine_failures=0
   domains_found=237 new_domains=67 aborted=False
   blocked=0 hold=11 dismissed=56 whitelisted=37
   uBlacklist.txt: published=1 already_listed=90 published_total=91 removed=0 pending_confirmation=1 reconfirmed=1 released=0 excluded_permanent_shape=3 would_publish=0 expired=1 cloaking_holds=191 cloaking_added=6
   manual_candidates: checked=206 promoted=0
 
-[2026-12-15T04:30+09:00] night=2026-12-15 mode=publish
   queries=1 empty_queries=1 engine_failures=0
   domains_found=266 new_domains=85 aborted=False
   blocked=4 hold=13 dismissed=68 whitelisted=36
   uBlacklist.txt: published=0 already_listed=91 published_total=91 removed=0 pending_confirmation=0 reconfirmed=0 released=0 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=202 cloaking_added=11
   manual_candidates: checked=206 promoted=1
 
-[2026-12-16T04:30+09:00] night=2026-12-16 mode=publish
   queries=1 empty_queries=2 engine_failures=2
   domains_found=203 new_domains=53 aborted=False
   blocked=0 hold=5 dismissed=48 whitelisted=27
   uBlacklist.txt: published=4 already_listed=91 published_total=95 removed=0 pending_confirmation=4 reconfirmed=4 released=0 excluded_permanent_shape=2 would_publish=0 expired=1 cloaking_holds=206 cloaking_added=4
   manual_candidates: checked=206 promoted=0
 
-[2026-12-20T23:54+09:00] night=2026-12-20 mode=publish
   queries=1 empty_queries=8 engine_failures=0
   domains_found=188 new_domains=43 aborted=False
   blocked=2 hold=5 dismissed=36 whitelisted=31
   uBlacklist.txt: published=2 already_listed=88 published_total=90 removed=0 pending_confirmation=5 reconfirmed=3 released=0 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=216 cloaking_added=2
   manual_candidates: checked=206 promoted=0
 
-[2026-12-21T04:30+09:00] night=2026-12-21 mode=publish
   queries=1 empty_queries=2 engine_failures=0
   domains_found=258 new_domains=66 aborted=False
   blocked=2 hold=4 dismissed=60 whitelisted=31
   uBlacklist.txt: published=2 already_listed=90 published_total=92 removed=0 pending_confirmation=4 reconfirmed=2 released=2 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=217 cloaking_added=1
   manual_candidates: checked=206 promoted=0
 
-[2026-12-22T04:30+09:00] night=2026-12-22 mode=publish
   queries=1 empty_queries=11 engine_failures=0
   domains_found=191 new_domains=50 aborted=False
   blocked=1 hold=7 dismissed=42 whitelisted=32
   uBlacklist.txt: published=2 already_listed=91 published_total=93 removed=1 pending_confirmation=2 reconfirmed=2 released=0 excluded_permanent_shape=3 would_publish=0 expired=1 cloaking_holds=219 cloaking_added=2
   manual_candidates: checked=206 promoted=0
 
-[2026-12-23T04:30+09:00] night=2026-12-23 mode=publish
   queries=1 empty_queries=8 engine_failures=0
   domains_found=180 new_domains=39 aborted=False
   blocked=4 hold=3 dismissed=32 whitelisted=26
   uBlacklist.txt: published=1 already_listed=93 published_total=94 removed=0 pending_confirmation=1 reconfirmed=1 released=0 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=222 cloaking_added=3
   manual_candidates: checked=206 promoted=0
 
-[2026-12-24T04:30+09:00] night=2026-12-24 mode=publish
   queries=1 empty_queries=4 engine_failures=0
   domains_found=234 new_domains=52 aborted=False
   blocked=3 hold=3 dismissed=46 whitelisted=37
   uBlacklist.txt: published=4 already_listed=93 published_total=97 removed=1 pending_confirmation=4 reconfirmed=4 released=0 excluded_permanent_shape=3 would_publish=0 expired=1 cloaking_holds=225 cloaking_added=3
   manual_candidates: checked=206 promoted=0
 
-[2026-12-25T04:30+09:00] night=2026-12-25 mode=publish
   queries=1 empty_queries=8 engine_failures=2
   domains_found=155 new_domains=25 aborted=False
   blocked=0 hold=3 dismissed=22 whitelisted=32
   uBlacklist.txt: published=2 already_listed=97 published_total=99 removed=0 pending_confirmation=3 reconfirmed=2 released=0 excluded_permanent_shape=3 would_publish=0 expired=0 cloaking_holds=226 cloaking_added=1
   manual_candidates: checked=206 promoted=0
 
-[2026-12-26T04:30+09:00] night=2026-12-26 mode=publish
   queries=1 empty_queries=6 engine_failures=0
   domains_found=219 new_domains=39 aborted=False
   blocked=3 hold=6 dismissed=30 whitelisted=35
   uBlacklist.txt: published=0 already_listed=98 published_total=98 removed=1 pending_confirmation=1 reconfirmed=0 released=1 excluded_permanent_shape=3 would_publish=0 expired=1 cloaking_holds=232 cloaking_added=6
   manual_candidates: checked=206 promoted=0
 
-[2026-12-27T04:30+09:00] night=2026-12-27 mode=publish
   queries=1 empty_queries=2 engine_failures=2
   domains_found=247 new_domains=63 aborted=False
   blocked=0 hold=8 dismissed=55 whitelisted=30
   uBlacklist.txt: published=2 already_listed=98 published_total=100 removed=0 pending_confirmation=3 reconfirmed=3 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=238 cloaking_added=5
   manual_candidates: checked=206 promoted=0
 
-[2026-12-28T04:30+09:00] night=2026-12-28 mode=publish
   queries=1 empty_queries=3 engine_failures=0
   domains_found=310 new_domains=102 aborted=False
   blocked=1 hold=15 dismissed=86 whitelisted=41
   uBlacklist.txt: published=0 already_listed=100 published_total=100 removed=0 pending_confirmation=0 reconfirmed=0 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=244 cloaking_added=5
   manual_candidates: checked=206 promoted=0
 
-[2026-12-29T04:30+09:00] night=2026-12-29 mode=publish
   queries=1 empty_queries=9 engine_failures=0
   domains_found=199 new_domains=60 aborted=False
   blocked=2 hold=5 dismissed=53 whitelisted=31
   uBlacklist.txt: published=1 already_listed=100 published_total=101 removed=0 pending_confirmation=1 reconfirmed=1 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=246 cloaking_added=1
   manual_candidates: checked=206 promoted=0
 
-[2026-12-30T04:30+09:00] night=2026-12-30 mode=publish
   queries=1 empty_queries=3 engine_failures=0
   domains_found=319 new_domains=115 aborted=False
   blocked=4 hold=20 dismissed=91 whitelisted=37
   uBlacklist.txt: published=1 already_listed=101 published_total=102 removed=0 pending_confirmation=2 reconfirmed=1 released=0 excluded_permanent_shape=4 would_publish=0 expired=0 cloaking_holds=258 cloaking_added=12
   manual_candidates: checked=206 promoted=0
 
-[2026-12-31T04:30+09:00] night=2026-12-31 mode=publish
   queries=1 empty_queries=10 engine_failures=2
   domains_found=177 new_domains=52 aborted=False
   blocked=0 hold=9 dismissed=43 whitelisted=27
   uBlacklist.txt: published=3 already_listed=102 published_total=105 removed=0 pending_confirmation=5 reconfirmed=4 released=0 excluded_permanent_shape=5 would_publish=0 expired=0 cloaking_holds=266 cloaking_added=8
+  manual_candidates: checked=206 promoted=0
+
+[2027-01-01T04:30+09:00] night=2027-01-01 mode=publish
+  queries=1 empty_queries=4 engine_failures=0
+  domains_found=256 new_domains=52 aborted=False
+  blocked=2 hold=3 dismissed=47 whitelisted=36
+  uBlacklist.txt: published=0 already_listed=105 published_total=105 removed=0 pending_confirmation=1 reconfirmed=0 released=1 excluded_permanent_shape=5 would_publish=0 expired=0 cloaking_holds=267 cloaking_added=1
   manual_candidates: checked=206 promoted=0

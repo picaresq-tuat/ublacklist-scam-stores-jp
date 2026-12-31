@@ -284,6 +284,7 @@
 *://*.web-werben.de/*
 *://*.weinschelassociates.com/*
 *://*.westernagriseeds.com/*
+*://*.wiccservices.fr/*
 *://*.xiaobingxitong.com/*
 *://*.zonapers.com/*
 *://*.zuludmc.com/*
