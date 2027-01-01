@@ -67,6 +67,7 @@
 *://*.diagakbari.com/*
 *://*.dienlanhminhdang.com/*
 *://*.dizigone.vn/*
+*://*.djfm-info.de/*
 *://*.dmdhakamanpower.com/*
 *://*.dominiquehervouet.com/*
 *://*.donanimhaber.com/*
@@ -156,6 +157,7 @@
 *://*.limo-deal.de/*
 *://*.limpar.cz/*
 *://*.lineproindia.com/*
+*://*.lockitupsafes.com/*
 *://*.logopedievooriedereen.nl/*
 *://*.loriini.pl/*
 *://*.lornadoonedental.co.uk/*
