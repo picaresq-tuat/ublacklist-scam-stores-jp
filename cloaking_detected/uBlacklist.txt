@@ -48,6 +48,7 @@
 *://*.borradailetrust.com/*
 *://*.c-cesar.com/*
 *://*.cabinet-medical-charmey.ch/*
+*://*.calummatravel-madagascar.com/*
 *://*.caremarketingagency.co.uk/*
 *://*.cartierinfo.com/*
 *://*.cbfinestfood.com/*
@@ -117,6 +118,7 @@
 *://*.helgaly.com/*
 *://*.hitachi-solutions.co.jp/*
 *://*.hoberg-reiche.de/*
+*://*.hoiku-box.net/*
 *://*.hooliestudio.fr/*
 *://*.hoplacircus.fr/*
 *://*.hovedstadens-revisionshus.dk/*
@@ -264,6 +266,7 @@
 *://*.tendersofyemen.com/*
 *://*.testmatick.com/*
 *://*.tgg-leer.de/*
+*://*.theaptdigital.com/*
 *://*.tmjaneda.hu/*
 *://*.toomaminerals.com/*
 *://*.topcamp.ch/*
